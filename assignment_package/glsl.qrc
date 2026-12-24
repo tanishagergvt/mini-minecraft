@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>glsl/lambert.frag.glsl</file>
+        <file>glsl/lambert.vert.glsl</file>
+        <file>glsl/flat.frag.glsl</file>
+        <file>glsl/flat.vert.glsl</file>
+        <file>glsl/instanced.vert.glsl</file>
+        <!-- Texture atlas for milestone 2 texturing -->
+        <file>textures/minecraft_textures_all.png</file>
+        <file>glsl/passthrough.vert.glsl</file>
+        <file>glsl/sky.frag.glsl</file>
+        <file>glsl/weather.vert.glsl</file>
+        <file>glsl/weather.frag.glsl</file>
+        <file>glsl/postprocess.frag.glsl</file>
+        <file>glsl/shadow.vert.glsl</file>
+        <file>glsl/shadow.frag.glsl</file>
+    </qresource>
+</RCC>
