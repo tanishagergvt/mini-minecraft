@@ -2,14 +2,9 @@
 
 A Minecraft-style voxel game with an endless, procedurally generated world, written in C++, OpenGL, and GLSL. Built by a team of three for CIS 4600 (Computer Graphics) at the University of Pennsylvania, Spring 2026.
 
-![A snowy peak, a mushroom gorge, and grassland meeting in one place](images/biomes.png)
-
-| | |
-|---|---|
 | ![Mushroom gorges cutting through a green valley ringed by mountains](images/valley.png) | ![Rivers winding through grassland with mountains behind](images/rivers.png) |
-| ![Giant red and brown mushrooms in a deep gorge](images/mushroom-gorge.png) | ![Mushrooms with glowing spots over a shaded river](images/glowing-mushrooms.png) |
-
-![Clusters of blue, orange, and white flowers on grassland](images/flowers.png)
+|---|---|
+| ![Mushrooms with glowing spots over a shaded river](images/glowing-mushrooms.png) | ![Clusters of blue, orange, and white flowers on grassland](images/flowers.png) |
 
 *These show the generated world with the sky, weather, and fog turned off.*
 
